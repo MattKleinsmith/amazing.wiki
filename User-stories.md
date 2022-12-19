@@ -60,6 +60,9 @@ Acceptance criteria:
 
 As a buyer, I want to be able to specify my physical address for each order. I also want to be able to have multiple addresses, so I can send gifts to friends, or order things when I'm out of town at a temporary address.
 
+Acceptance criteria:
+* Full CRUD
+
 ---
 
 ## Reviews
