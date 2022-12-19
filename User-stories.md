@@ -54,6 +54,14 @@ Acceptance criteria:
 
 ---
 
+## Physical addresses
+
+![image](https://user-images.githubusercontent.com/8968171/208548154-68ce2e2a-f8cf-4a15-ae35-d2975326ce7f.png)
+
+As a buyer, I want to be able to specify my physical address for each order. I also want to be able to have multiple addresses, so I can send gifts to friends, or order things when I'm out of town at a temporary address.
+
+---
+
 ## Reviews
 
 ![image](https://user-images.githubusercontent.com/8968171/208547826-a9aaed93-a54d-435d-a032-38d0c78b3f75.png)
