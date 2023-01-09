@@ -13,7 +13,7 @@
 * Logged in users can CRUD their own physical addresses.
 * Logged in users can specify a physical address during checkout
 
-## Shopping carts
+## [Not implemented] Shopping carts
 * Users can CRUD shopping cart items
 * Logged in users can checkout
 * Logged in users can buy a product in one click from the product's page
